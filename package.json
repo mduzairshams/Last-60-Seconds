@@ -1,3 +1,20 @@
-{"name":"last-60-seconds","private":true,"version":"1.0.0","type":"module",
-"scripts":{"dev":"vite","build":"vite build --base=./","preview":"vite preview"},
-"dependencies":{"phaser":"^3.90.0"},"devDependencies":{"vite":"^6.0.0"}}
+{
+  "name": "last-60-seconds",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}

@@ -1,5 +1,7 @@
 # Last 60 Seconds
-Setup (Node 18+): `npm install`, then `npm run dev`. Production: `npm run build`, upload the contents of `dist/`.
+Setup (Node 18+): `npm ci`, then `npm run dev`. Production: `npm run build`, upload the contents of `dist/`.
+
+Vercel uses `npm ci` and `npm run build` to generate the static site in `dist/`. The Vite build keeps relative asset paths for static hosting.
 
 ## Features
 4 arenas with obstacles (hazards in Toxic Wasteland); 15 upgrades in 4 rarities; Credits, Shards and Tokens;
